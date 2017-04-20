@@ -5,6 +5,7 @@ https://jsfiddle.net/
 Web :
 
 MVC : 
+http://stackoverflow.com/questions/4743741/difference-between-viewresult-and-actionresult
 
 DB :
 https://code.msdn.microsoft.com/Dapper-and-Repository-68710cd7
