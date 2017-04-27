@@ -4,6 +4,9 @@ https://jsfiddle.net/
 
 Web :
 
+Call Ajax : https://cmatskas.com/update-an-mvc-partial-view-with-ajax/
+
+
 CSS: http://bootsnipp.com/
 
 MVC : 
